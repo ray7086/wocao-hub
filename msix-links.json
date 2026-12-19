@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-19T06:20:53Z",
+  "packages": {
+    "arm64": {
+      "url": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/13ac6db1-2822-4765-968e-eb5edb4c5ae2?P1=1797678542&P2=404&P3=2&P4=LHEEDZoTZal%2buggI%2bQ8bW%2fGtlH%2bU%2b8b2auL%2f5jRnqGEyyMbjALJkG5CNOswS8MnOiyHn9fxOOZUPnNhoC2o3Uw%3d%3d",
+      "expiresAt": "2026-12-19T11:09:02Z"
+    },
+    "x64": {
+      "url": "http://tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/97db2321-bd62-4a17-aead-feaf17eeec5c?P1=1797678173&P2=404&P3=2&P4=hZZOmzNKtbEQC9s3OFB6%2fqLY8PAxfCs9YJCBL3xlir7dKq12DKedOtW3qeRh5zMnpDxP9F3JOvf4CR2D96Z8Wg%3d%3d",
+      "expiresAt": "2026-12-19T11:02:53Z"
+    }
+  }
+}
